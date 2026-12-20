@@ -15,7 +15,7 @@ I enjoy building things end to end: from an AI agent that remembers its users to
 | Project | What it is | Stack |
 |---|---|---|
 | [AI Chat Agent with Memory](https://github.com/nicolasfernandez-dev/first-self-learning-ai) | Terminal chat agent that remembers users across conversations | Python · mem0 · Qdrant · Gemini |
-| [Jump Spikes](https://github.com/nicolasfernandez-dev/jump-spikes) | 2D mobile arcade game with procedural obstacles and object pooling | C# · Unity |
+| [Picoteo](https://github.com/nicolasfernandez-dev/picoteo) | 2D mobile arcade game with different minigames | C# · Unity |
  
 ### 🛠️ Tech I use
  
